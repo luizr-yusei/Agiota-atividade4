@@ -1,0 +1,23 @@
+input {
+padding: 10px;
+border: 2px solid #b83c3c;
+border-radius: 5px;
+transition: 0.3s;
+
+}
+input:focus {
+border-color: #66afe9;
+box-shadow: 0 0 8px rgba(0, 123, 255, 0.5);
+outline: none;
+}
+.hidden{
+display: none;
+
+}
+.lucro-baixo {
+    color: #ff0000; /* Vermelho */
+}
+
+.lucro-alto {
+    color: #28a745; /* Verde */
+}
